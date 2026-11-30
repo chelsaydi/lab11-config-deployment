@@ -1,0 +1,36 @@
+Lab 11 Package Verification - Chelsea_Saydi
+Generated: 2026-11-30 11:18:42 UTC
+
+DEB metadata:
+ new Debian package, version 2.0.
+ size 439036 bytes: control archive=384 bytes.
+     243 bytes,     8 lines      control
+ Package: helloworld
+ Version: 1.0
+ Section: utils
+ Priority: optional
+ Architecture: amd64
+ Maintainer: Chelsea_Saydi <ces13@mail.aub.edu>
+ Description: A simple Hello World application
+  Prints "Hello, World from Chelsea_Saydi!" to standard output.
+
+DEB contents:
+drwxr-xr-x chelseasaydi/staff 0 2026-11-30 13:17 ./
+drwxr-xr-x chelseasaydi/staff 0 2026-11-30 13:17 ./usr/
+drwxr-xr-x chelseasaydi/staff 0 2026-11-30 13:17 ./usr/local/
+drwxr-xr-x chelseasaydi/staff 0 2026-11-30 13:17 ./usr/local/bin/
+-rwxr-xr-x chelseasaydi/staff 1697920 2026-11-30 13:17 ./usr/local/bin/helloworld
+drwxr-xr-x chelseasaydi/staff       0 2026-11-30 13:17 ./usr/share/
+drwxr-xr-x chelseasaydi/staff       0 2026-11-30 13:17 ./usr/share/doc/
+drwxr-xr-x chelseasaydi/staff       0 2026-11-30 13:17 ./usr/share/doc/helloworld/
+-rw-r--r-- chelseasaydi/staff     293 2026-11-30 13:17 ./usr/share/doc/helloworld/README.md
+-rw-r--r-- chelseasaydi/staff     440 2026-11-30 13:17 ./usr/share/doc/helloworld/user_guide.txt
+
+Binary formats:
+msi/helloworld.exe:                 PE32+ executable (console) x86-64, for MS Windows
+deb/myapp/usr/local/bin/helloworld: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, with debug_info, not stripped
+
+SHA-256:
+1848552ec638fb94f9fe51bcc782a233c22c2dc85ebedee94c8a03d7396803a5  helloworld_Chelsea_Saydi.msi
+6a1fae6515723ea80678da60f1555d493be6de5b490cc4cc5af7ef12fefd0f38  deb/helloworld_Chelsea_Saydi.deb
+620f60732a379c897422c59052532fc0230b822d4f0cff870bbaedf297aacd37  source_Chelsea_Saydi.zip

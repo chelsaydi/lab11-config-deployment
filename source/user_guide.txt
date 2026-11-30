@@ -1,0 +1,14 @@
+Hello World Application
+Author: Chelsea_Saydi
+
+Installation
+1. Install the MSI package on Windows or the DEB package on Debian/Ubuntu.
+2. Run the helloworld executable to display the greeting.
+
+MSI location:
+The MSI installer places the application and documentation under
+Program Files\HelloWorld_Chelsea_Saydi.
+
+DEB location:
+The binary is installed at /usr/local/bin/helloworld.
+Documentation is installed at /usr/share/doc/helloworld/.

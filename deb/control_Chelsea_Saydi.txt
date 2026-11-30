@@ -1,0 +1,8 @@
+Package: helloworld
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Chelsea_Saydi <ces13@mail.aub.edu>
+Description: A simple Hello World application
+ Prints "Hello, World from Chelsea_Saydi!" to standard output.

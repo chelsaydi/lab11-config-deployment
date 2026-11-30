@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product
+    Id="*"
+    Name="Hello World Chelsea_Saydi"
+    Language="1033"
+    Version="1.0.0"
+    Manufacturer="Chelsea_Saydi"
+    UpgradeCode="D8E7C3BA-6D56-4A31-8FBE-2EEB2D5C18A7">
+    <Package
+      InstallerVersion="200"
+      Compressed="yes"
+      InstallScope="perMachine"
+      Description="Hello World application by Chelsea_Saydi"
+      Manufacturer="Chelsea_Saydi" />
+    <Media Id="1" Cabinet="helloworld.cab" EmbedCab="yes" />
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLFOLDER" Name="HelloWorld_Chelsea_Saydi">
+          <Component Id="HelloWorldComponent" Guid="2A1C9E53-2DC7-4A80-A8BB-4D0D6A7AC4E1">
+            <File Id="HelloWorldExe" Name="helloworld.exe" Source="helloworld.exe" KeyPath="yes" />
+            <File Id="ReadmeFile" Name="README.md" Source="README.md" />
+            <File Id="UserGuideFile" Name="user_guide.txt" Source="user_guide.txt" />
+          </Component>
+        </Directory>
+      </Directory>
+    </Directory>
+
+    <Feature Id="MainFeature" Title="Hello World Chelsea_Saydi" Level="1">
+      <ComponentRef Id="HelloWorldComponent" />
+    </Feature>
+  </Product>
+</Wix>
